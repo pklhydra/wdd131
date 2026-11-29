@@ -1,6 +1,6 @@
 :root {
-    --cor-corpo: #c9c9c9;
-    --cor-destaque: #0044ff;
+    --cor-corpo: #dedede;
+    --cor-destaque: #0733b8;
     --cor-texto2: #fff;
 }
 
@@ -131,4 +131,10 @@ label span {
 
 footer {
     margin-top: 15px;
+}
+
+@media screen and (min-width: 690px) {
+    body {
+    width: 700px;
+}
 }
