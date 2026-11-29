@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarefa Formulário de Avaliaçao de Produto</title>
+    <link rel="stylesheet" href="estilos/formulario.css">
+    <meta name="author" content="Yan Antunes Machado">
+    <meta name="description" content="Formulário de Avaliação de Produto">
+    <script src="scripts/formulario.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Agrave+Pro:wght@100..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1>Avaliação de Produtos</h1>
+    </header>
+
+    <main>
+        <form method="get" action="avaliacao.html">
+        <div class="nome-produto">
+            <label for="roduto">Nome do Produto</label>
+            <select name="produto" id="produto" required>
+                <option value="" disabled selected>Escolha um Produto</option>
+            </select>
+        </div>
+        <fieldset class="calss-geral">
+            <legend>Classificação Geral</legend>
+            <label for="estrela1">
+                <input type="radio" id="estrela1" name="classificacao" value="1" required> &star;
+            </label>
+            <label for="estrela2">
+                <input type="radio" id="estrela2" name="classificacao" value="2" required> &star;&star;
+            </label>
+            <label for="estrela3">
+                <input type="radio" id="estrela3" name="classificacao" value="3" required> &star;&star;&star;
+            </label>
+            <label for="estrela4">
+                <input type="radio" id="estrela4" name="classificacao" value="4" required> &star;&star;&star;&star;
+            </label>
+            <label for="estrela5">
+                <input type="radio" id="estrela5" name="classificacao" value="5" required> &star;&star;&star;&star;&star;
+            </label>
+        </fieldset>
+
+        <div class="date">
+            <label for="date">Data de Instalaçao</label>
+            <input type="date" name="date" id="date" required>
+        </div>
+
+        <fieldset class="recursos-uteis">
+            <legend>Quais Recursos voce achou úteis no produto?</legend>
+            <label for="durabilidade">
+                <input type="checkbox" name="durabilidade" id="durabilidade" value="durabilidade">
+                Durabilidade
+            </label>
+            <label for="facilidade">
+                <input type="checkbox" name="facilidade" id="facilidade" value="facilidade">
+                Facilidade
+            </label>
+            <label for="desempenho">
+                <input type="checkbox" name="desempenho" id="desempenho" value="desempenho">
+                Desempenho
+            </label>
+        </fieldset>
+
+        <div class="feedback">
+            <label for="feedback">Avaliaçao Escrita <span>(Opcional)</span></label>
+            <textarea name="feedback" id="feedback" rows="4" placeholder="Escreva aqui a sua opniao"></textarea>
+        </div>
+
+        <div class="nome-user">
+            <label for="usuario">Digite o seu nome <span>(Opcional)</span></label>
+            <input type="text" name="usuario" id="usuario" placeholder="Seu nome">
+        </div>
+
+        <div class="enviar">
+            <input type="submit" value="Enviar Avaliaçao">
+        </div>
+        </form>
+    </main>
+
+    <footer>
+    <p>© <span id="currentyear"></span> | Yan Antunes Machado</p>
+    <p id="lastModified"></p>
+    </footer>
+</body>
+</html>
