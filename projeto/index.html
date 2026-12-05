@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Apresentação da transportadora e suas competências">
+    <meta name="author" content="Yan Antunes Machado">
+    <title>Transportes Tofano</title>
+    <link rel="stylesheet" href="estilos/styles.css">
+    <script src="script/script.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Agrave+Pro:wght@100..700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="header-img">
+            <img src="imagens/logo.png" alt="Logo Tofano Transportes" width="130">
+        </div>
+        <div class="header-container">
+
+            <div class="header-nav" id="header-nav">
+                <nav>
+                    <a href="index.html">Página Inicial</a>
+                    <a href="contato.html">Entre em Contato</a>
+                    <a href="servicos.html">Serviços</a>
+                </nav>
+            </div>
+            <button id="menu-btn" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="header-nav">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+        </div>
+            <a href="orcamento.html" class="btn-orcamento">Faça uma cotação</a>
+    </header>
+
+    <main>
+        <div class="hero">
+        <picture>
+            <source srcset="imagens/hero-pequeno.png" media="(max-width: 675px)" >
+            <img src="imagens/hero-grande.png" alt="Imagem de caminhão">
+        </picture>
+        <div class="hero-text">
+            <h1>Conectando destinos. Movimentando negócios.</h1>
+            <h3>Soluções em transporte rodoviário com compromisso, eficiência e confiança em cada quilômetro.</h3>
+        </div>
+    </div>
+
+    <section class="seja-parceiro">
+        <img src="imagens/usuarios-alt.png" alt="Imagem sobre parcerias">
+        <div class="seja-parceiro-text">
+            <h1>Seja nosso parceiro</h1>
+            <p>Acreditamos que grandes resultados são construídos por meio de boas parcerias. Na Tofano Transportes, buscamos conectar empresas e pessoas através de soluções de transporte eficientes, seguras e confiáveis.</p>
+            <p>Se sua empresa procura um parceiro comprometido com a qualidade, pontualidade e responsabilidade em cada entrega, queremos conhecer você.</p>
+            <h3>Vamos crescer juntos e construir novas oportunidades!</h3>
+        </div>
+    </section>
+
+    <section class="frota">
+        <div class="frota-background">
+            <img src="imagens/frota-background.png" alt="Foto da frota de caminhões" loading="lazy">
+        </div>
+
+        <div class="frota-info">
+            <div class="content">
+                <div class="frota-img">
+                    <img src="imagens/caminhoes-frota.png" alt="Caminhões da frota" loading="lazy">
+                </div>
+                <div class="infos">
+                    <p>Possuímos diversos meios de transporte para que todos os nossos clientes consigam ser atendidos, entre eles:</p>
+                    <div class="frota-segurança">
+                        <h2>Segurança</h2>
+                        <p>Todos os veículos são monitorados 24 horas por dia e contam com um seguro total das cargas.</p>
+                    </div>
+                    <div class="frota-manutencao">
+                        <h2>Manutenção</h2>
+                        <p>Nossa frota está em excelente estado de conservação, motivada pelo programa de manutenção periódica.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="polos-logisticos">
+        <img src="imagens/polos-map.png" alt="Mapa dos polos logísticos" loading="lazy">
+        <div class="polos">
+            <h1>PRESENÇA ESTRATÉGICA E EFICIÊNCIA LOGÍSTICA</h1>
+            <p>A Tofano Transportes trabalha para oferecer soluções logísticas que aproximam empresas e facilitam a movimentação de mercadorias. Nossa estrutura operacional é organizada para proporcionar maior agilidade nos processos de coleta, distribuição e entrega.</p>
+            <p>Com foco em pontualidade, segurança e eficiência, buscamos atender às necessidades de cada operação, mantendo o compromisso com nossos clientes em todas as etapas do transporte.</p>
+            <h3>Nossa operação é baseada em três pilares:</h3>
+            <ul>
+                <li>Agilidade operacional: planejamento de rotas e organização das entregas.</li>
+                <li>Logística integrada: coordenação das etapas de coleta, transporte e distribuição.</li>
+                <li>Compromisso com o cliente: atenção às necessidades de cada parceiro e operação.</li>
+            </ul>
+        </div>
+    </section>
+    </main>
+    <footer>
+        <div class="footer-1">
+            <img src="imagens/logo.png" alt="Logo Tofano Transportes" width="130" loading="lazy">
+            <div class="navegacao">
+                <h4>NAVEGAÇÃO</h4>
+                <nav>
+                    <a href="index.html">Página Inicial</a>
+                    <a href="contato.html">Entre em Contato</a>
+                    <a href="servicos.html">Serviços</a>
+                    <a href="referencias.html">Referências</a>
+                </nav>
+            </div>
+
+            <div class="atendimento">
+                <h4>ATENDIMENTO</h4>
+                <address>
+                    <p>Ribeirão - SP</p>
+                    <p>CEP 10000-000</p>
+                </address>
+                <p>(16) 98800-0000</p>
+            </div>
+
+            <div class="inscreva-se">
+                <h4>INSCREVA-SE</h4>
+                <p>Receba nossa newsletter</p>
+                <form action="inscreva-se">
+                    <label for="nome">Nome<input type="text" id="nome" name="nome" placeholder="Digite seu nome"></label>
+                    <label for="Email">E-mail<input type="email" id="Email" name="Email" placeholder="Digite seu e-mail"></label>
+                    <button type="submit">ENVIAR</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-2">
+            <span id="direitos"></span>
+            <span id="ultimamod"></span>
+        </div>
+    </footer>
+</body>
+</html>
