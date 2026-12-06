@@ -1,7 +1,7 @@
 :root {
     --cor-primaria: #fff;
     --cor-secundaria: #035f80;
-    --cor-destaque: #006f97;
+    --cor-destaque: #024E69;
     --cor-texto1: #006387;
     --cor-texto2: #fff;
     --cor-texto3: #202020;
@@ -67,10 +67,6 @@ header {
     background-color: var(--cor-destaque);
     color: var(--cor-texto2);
     white-space: nowrap;
-}
-
-.btn-orcamento:hover {
-    background-color: var(--cor-secundaria);
 }
 
 @media (max-width: 675px) {
@@ -495,7 +491,7 @@ header {
 }
 
 .contato-form span {
-    color: red;
+    color: #A80000;
 }
 
 .contato-form h2 {
@@ -664,5 +660,95 @@ footer address {
         flex-direction: column;
         align-items: center;
         text-align: center;
+    }
+}
+
+/*REFERÊNCIAS*/
+
+.pagina-referencias {
+    min-height: 100vh;
+    background-color: var(--cor-primaria);
+    color: var(--cor-texto3);
+    line-height: 1.6;
+}
+
+.pagina-referencias .referencias-header {
+    display: block;
+    position: relative;
+    width: 100%;
+    margin-bottom: 0;
+    padding: 32px 20px;
+    box-sizing: border-box;
+    background-color: var(--cor-secundaria);
+    color: var(--cor-texto2);
+}
+
+.pagina-referencias .referencias-header-conteudo,
+.pagina-referencias .referencias-main {
+    width: min(100%, 850px);
+    margin: 0 auto;
+}
+
+.pagina-referencias .referencias-identidade {
+    margin-bottom: 4px;
+}
+
+.pagina-referencias .referencias-header h1 {
+    margin-bottom: 4px;
+    font-size: 32px;
+}
+
+.pagina-referencias .referencias-main {
+    padding: 0 20px 48px;
+    box-sizing: border-box;
+}
+
+.pagina-referencias .referencias-lista {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.pagina-referencias .referencia-secao {
+    padding: 28px 0;
+    border-bottom: 1px solid #dce5e9;
+}
+
+.pagina-referencias .referencia-secao h2 {
+    margin-bottom: 12px;
+    color: var(--cor-secundaria);
+    font-size: 22px;
+}
+
+.pagina-referencias .referencia-secao p {
+    margin-bottom: 12px;
+}
+
+.pagina-referencias .referencia-secao ul {
+    padding-left: 20px;
+}
+
+.pagina-referencias .referencia-secao li {
+    margin-top: 8px;
+}
+
+.pagina-referencias .referencia-secao a {
+    color: var(--cor-secundaria);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+.pagina-referencias .referencia-secao a:focus-visible {
+    outline: 2px solid var(--cor-secundaria);
+    outline-offset: 3px;
+}
+
+@media (max-width: 675px) {
+    .pagina-referencias .referencias-header {
+        padding: 24px 16px;
+    }
+
+    .pagina-referencias .referencias-main {
+        padding: 0 16px 32px;
     }
 }
