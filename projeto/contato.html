@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Apresentação da transportadora e suas competências">
+    <meta name="description" content="Entre em contato com a empresa para todo tipo de assunto">
     <meta name="author" content="Yan Antunes Machado">
     <title>Transportes Tofano</title>
     <link rel="stylesheet" href="estilos/styles.css">
@@ -33,11 +33,47 @@
             </button>
             
         </div>
-            <a href="orcamento.html" class="btn-orcamento">Faça uma cotação</a>
+            <a href="contato.html" class="btn-orcamento">Faça uma cotação</a>
     </header>
 
     <main>
+        <div class="contato">
+            <section class="contato-hero">
+                <h1>Vamos conservar?</h1>
+                <p>Estamos prontos para conhecer sua empresa e encontrar as melhores soluções para sua operação.</p>
+            </section>
 
+            <section class="contato-container">
+                <div class="contato-info">
+                    <h2>Entre em contato</h2>
+                    <p>Tem interesse em trabalhar com a Tofano Transportes? Envie uma mensagem e nossa equipe poderá conversar com você.</p>
+
+                <form class="contato-form" action="#" method="post">
+                    <h2>Envie sua mensagem</h2>
+
+                    <label for="nome">Nome completo <span>*</span></label>
+                    <input type="text" id="nome" name="nome" placeholder="Digite seu nome" autocomplete="name" required>
+
+                    <label for="empresa">Empresa</label>
+                    <input type="text" id="empresa" name="empresa" placeholder="Digite o nome da sua empresa">
+
+                    <label for="email">Email <span>*</span></label>
+                    <input type="email" id="email" name="email" placeholder="Digite seu E-mail" autocomplete="email" required>
+
+                    <label for="assunto">Assunto <span>*</span></label>
+                    <select name="assunto" id="assunto" required>
+                        <option value="" disabled selected>Selecione um assunto</option>
+                        <option value="parceria">Nova parceria</option>
+                        <option value="servicos">Informaçoes sobre serviços</option>
+                        <option value="outros">Outros assuntos</option>
+                    </select>
+
+                    <label for="mensagem">Mensagem <span>*</span></label>
+                    <textarea name="mensagem" id="mensagem" rows="5" required></textarea>
+                    <button type="submit">Enviar mensagem</button>
+                </form>
+            </section>
+        </div>
     </main>
     <footer>
         <div class="footer-1">
@@ -65,7 +101,7 @@
                 <h4>INSCREVA-SE</h4>
                 <p>Receba nossa newsletter</p>
                 <form action="inscreva-se">
-                    <label for="nome">Nome<input type="text" id="nome" name="nome" placeholder="Digite seu nome"></label>
+                    <label for="nome-footer">Nome<input type="text" id="nome-footer" name="nome" placeholder="Digite seu nome"></label>
                     <label for="Email">E-mail<input type="email" id="Email" name="Email" placeholder="Digite seu e-mail"></label>
                     <button type="submit">ENVIAR</button>
                 </form>

@@ -322,6 +322,239 @@ header {
     }
 }
 
+
+/*SERVIÇOS*/
+
+.servicos-intro {
+    width: 100%;
+    padding: 80px 20px;
+    text-align: center;
+    background-color: var(--cor-secundaria);
+    color: var(--cor-texto2);
+}
+
+.servicos-intro h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.servicos-intro p {
+    max-width: 650px;
+    margin: 0 auto;
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+.consulta-regiao {
+    max-width: 900px;
+    margin: 60px auto;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.consulta-regiao h2 {
+    color: var(--cor-texto1);
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.consulta-regiao p {
+    margin-bottom: 25px;
+    line-height: 1.5;
+}
+
+#form-consulta select {
+    padding: 12px;
+    min-width: 220px;
+    border: 1px solid var(--cor-secundaria);
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+#form-consulta button {
+    padding: 12px 25px;
+    background-color: var(--cor-secundaria);
+    color: var(--cor-texto2);
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+#form-consulta button:hover {
+    background-color: var(--cor-destaque);
+}
+
+#resultado {
+    max-width: 500px;
+    margin: 25px auto 0;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+@media (max-width: 600px) {
+
+    .servicos-intro {
+        padding: 50px 20px;
+    }
+
+    .servicos-intro h1 {
+        font-size: 1.8rem;
+    }
+
+    .consulta-regiao {
+        margin: 30px auto;
+        padding: 30px 20px;
+    }
+
+    .consulta-regiao h2 {
+        font-size: 1.5rem;
+    }
+
+    #form-consulta {
+        flex-direction: column;
+    }
+
+    #form-consulta select {
+        margin-top: 5px;
+        margin-bottom: 20px;
+    }
+
+    #form-consulta select, #form-consulta button {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
+
+.estados-atendidos {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.estados-atendidos h2 {
+    color: var(--cor-texto1);
+    margin-bottom: 15px;
+}
+
+/*CONTATO*/
+
+.contato {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    min-height: 70vh;
+}
+
+.contato-hero {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    background-color: var(--cor-destaque);
+    color: var(--cor-texto2);
+    height: 150px;
+    padding: 1.5rem;
+    margin-bottom: 30px;
+    box-sizing: border-box;
+}
+
+.contato-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    margin-bottom: 50px;
+    padding: 0 1.25rem;
+    box-sizing: border-box;
+}
+
+.contato-info {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.contato-form {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+    max-width: 520px;
+    margin: 0 auto;
+    padding: 2rem;
+    box-sizing: border-box;
+    text-align: left;
+    background-color: var(--cor-primaria);
+    border: 1px solid rgba(3, 95, 128, 0.16);
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(3, 95, 128, 0.12);
+}
+
+.contato-form span {
+    color: red;
+}
+
+.contato-form h2 {
+    margin-bottom: 1.5rem;
+    color: var(--cor-secundaria);
+    text-align: center;
+}
+
+.contato-form label {
+    margin-top: 0.85rem;
+    margin-bottom: 0.35rem;
+    color: var(--cor-texto3);
+    font-weight: 600;
+}
+
+.contato-form input, .contato-form select, .contato-form textarea {
+    width: 100%;
+    padding: 0.75rem;
+    box-sizing: border-box;
+    border: 1px solid #bcc9ce;
+    border-radius: 6px;
+    background-color: var(--cor-primaria);
+    color: var(--cor-texto3);
+    font-size: 1rem;
+}
+
+.contato-form input:focus, .contato-form select:focus, .contato-form textarea:focus {
+    border-color: var(--cor-destaque);
+    outline: 3px solid rgba(0, 111, 151, 0.16);
+}
+
+.contato-form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.contato-form button {
+    margin-top: 1.25rem;
+    padding: 0.85rem 1.25rem;
+    border: 0;
+    border-radius: 6px;
+    background-color: var(--cor-destaque);
+    color: var(--cor-texto2);
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.contato-form button:hover {
+    background-color: var(--cor-secundaria);
+}
+
+
+
+
+
+
+/*FOOTER*/
+
 footer {
     display: flex;
     flex-direction: column;
@@ -406,6 +639,19 @@ footer address {
 }
 
 @media (max-width: 675px) {
+    .contato-hero {
+        height: auto;
+        min-height: 150px;
+    }
+
+    .contato-container {
+        padding: 0 0.75rem;
+    }
+
+    .contato-form {
+        padding: 1.25rem;
+    }
+
     .footer-1 {
         grid-template-columns: 1fr;
     }
